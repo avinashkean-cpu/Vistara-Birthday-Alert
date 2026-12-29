@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Birthday Reminder
 
 PowerShell script CSV file check karke aaj ke birthdays Slack par bhejti hai.
@@ -23,3 +24,7 @@ PowerShell script CSV file check karke aaj ke birthdays Slack par bhejti hai.
 6. Pipeline save karke manually run karo. Daily run ke liye Triggers mein schedule set karo.
 
 Webhook URL ko script ya CSV mein mat likho, aur repository mein commit mat karo.
+=======
+# Vistara-Birthday-Alert
+birthday alret
+>>>>>>> 12e7bdb08a047b78521b199d1ac27b9c1680f8fe
